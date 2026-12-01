@@ -10,6 +10,8 @@ authors = ["Gebardensprache <gebardensprache@proton.me>"]
 edition = "2024"
 license = "AGPL-3.0"
 repository = "https://github.com/Gebardensprache/mclang4r"
+homepage = "https://github.com/Gebardensprache/mclang4r"
+readme = "README.md"
 
 # https://github.com/microsoft/edit/blob/main/Cargo.toml
 # `opt-level = "s"` significantly reduces binary size.
